@@ -86,8 +86,7 @@ const CONFIG = {
   instagram: "",
   worker: "",                 // آدرس Worker، مثل https://dj-bot.xxx.workers.dev
   tracks: [
-    {title:"میکس عروسی", text:"شاد و پرانرژی", file:"music/1.mp3", image:"images/cover1.jpg"},
-    {title:"میکس مهمانی", text:"ریتم تند", file:"music/2.mp3", image:"images/cover2.jpg"}
+    {title:"میکس عروسی", text:"شاد و پرانرژی", file:"music/track1.mp3", image:"images/cover1.jpg"}
   ]
 };
 // ====================================
@@ -155,7 +154,7 @@ $("#cf").onsubmit = async e => {
 <button id="bgm" class="gold" style="position:fixed;bottom:16px;right:16px;z-index:3">پخش موزیک</button>
 <script>
 // موزیک پس‌زمینه: برای تغییر آهنگ، مسیر زیر را عوض کن
-const bg = new Audio("music/1.mp3"), bb = document.getElementById("bgm");
+const bg = new Audio("music/track1.mp3"), bb = document.getElementById("bgm");
 bg.loop = true; bg.volume = 0.4;
 const playBg = () => bg.play().catch(() => {});
 bg.onplay = () => bb.textContent = "قطع موزیک";
